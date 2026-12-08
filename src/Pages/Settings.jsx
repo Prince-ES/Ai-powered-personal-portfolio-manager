@@ -1,11 +1,13 @@
 import {useState} from 'react';
 import Navbar from '../Components/Navbar';
 import DashboardLogo from '../assets/dashboardLogo.svg';
+import {useAuth} from '../context/AuthContext.jsx';
 // import '../Dashboard.css';
 
 function Settings (){
 
     const [select,setSelect] = useState('INR');
+    const {userInfo} = useAuth();
     return (
         <div className="dashboard pt-16">
             <Navbar DashboardLogo={DashboardLogo} currentPage="Settings" className="fixed w-full z-4 top-4"/>
@@ -18,11 +20,11 @@ function Settings (){
                         <label htmlFor="" className="text-2xl font-bold mb-2    ">Profile</label>
                         <div className="name flex gap-4 text-xl">
                             <label htmlFor="">Name : </label>
-                            <span>Prince</span>
+                            <span>{userInfo?.username ? userInfo?.username : 'Not provided'}</span>
                         </div>
                         <div className="name flex gap-4 text-xl ">
                             <label htmlFor="" >Email : </label>
-                            <span className="text-lg">mauryaprince379@gmail.com</span>
+                            <span className="text-lg">{userInfo?.email ? userInfo?.email : 'Not provided'}</span>
                         </div>
                     </div>
                     <div className="theme flex flex-col gap-2">
