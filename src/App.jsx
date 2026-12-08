@@ -21,7 +21,6 @@ function App() {
   const [transactions,setTransactions] = useState([]);
   const [holdings,setHoldings] = useState([]);
 
-    console.log("🔴 APP RENDER");
   const {userInfo} = useAuth();
 
     async function updateTransactions (){
@@ -77,10 +76,10 @@ function App() {
 
    
     for(const transaction of transactions){
-        if(new Date(transaction.date).getMonth() === new Date().getMonth()){
+        if(new Date(transaction.date).getMonth() === (userInfo? new Date().getMonth(): 7)){
             prevMonthTransactions.push(transaction);    
         }
-        if(new Date(transaction.date).getMonth() ===new Date().getMonth()-1){
+        if(new Date(transaction.date).getMonth() === (userInfo? new Date().getMonth()-1: 6)){
             monthBeforePrevTransactions.push(transaction);
         }
     }

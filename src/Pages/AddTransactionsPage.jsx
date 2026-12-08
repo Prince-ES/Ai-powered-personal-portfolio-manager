@@ -28,7 +28,7 @@ function AddTransactionPage( { updateTransactions}){
     }
 
     async function saveTransaction(){
-        await postTransaction(userInfo.ownerId, title, amount, type, category, notes);
+        await postTransaction(userInfo?.ownerId, title, amount, type, category, notes);
         await updateTransactions();     
     }
 
