@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import Navbar from '../Components/Navbar';
-import DashboardLogo from '../assets/dashboardLogo.svg';
+import DashboardLogo from '../assets/DashboardLogo.svg';
 import {useAuth} from '../context/AuthContext.jsx';
 // import '../Dashboard.css';
 

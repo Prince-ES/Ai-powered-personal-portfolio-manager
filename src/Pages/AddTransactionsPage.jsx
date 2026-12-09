@@ -3,7 +3,7 @@ import Navbar from '../Components/Navbar.jsx';
 import { postTransaction } from '../api/transactions.js';
 import {useAuth} from '../context/AuthContext.jsx';
 // import '../Dashboard.css';
-import DashboardLogo from '../assets/dashboardLogo.svg'
+import DashboardLogo from '../assets/DashboardLogo.svg'
 
 function AddTransactionPage( { updateTransactions}){
     const [title, setTitle] = useState('');

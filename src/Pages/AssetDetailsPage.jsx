@@ -2,7 +2,7 @@ import Navbar from '../Components/Navbar';
 import PriceChartAAPL from '../Components/PriceChartAAPL';
 import {useEffect,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
-import DashboardLogo from '../assets/dashboardLogo.svg';
+import DashboardLogo from '../assets/DashboardLogo.svg';
 // import '../Dashboard.css';
 import { priceChartData } from '../api/priceChartData';
 

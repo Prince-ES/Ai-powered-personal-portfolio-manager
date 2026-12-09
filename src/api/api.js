@@ -2,8 +2,9 @@ import axios from 'axios';
 import { getAccessToken } from './auth';
 
 export const api = axios.create({
-    baseURL:'http://localhost:5000/api',
-    timeout: 20000
+    baseURL:import.meta.env.VITE_API_URL,
+    timeout: 20000,
+    withCredentials:true,
 });
 
 let accessToken = null;

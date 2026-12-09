@@ -12,7 +12,6 @@ import SignupPage from './Pages/SignupPage.jsx';
 import Index from './Pages/Index.jsx';
 import AiInsightsPage from './Pages/AiInsightsPage.jsx';
 import Settings from './Pages/Settings.jsx'
-import Test from './Pages/Test.jsx';
 import { getExampleTransactions, getTransactions } from './api/transactions.js';
 import { getExampleHoldings, getHoldings } from './api/holdings.js';
 import {useAuth} from './context/AuthContext.jsx';
@@ -106,7 +105,6 @@ function App() {
       <Routes>
         <Route path="/signup" element={<SignupPage mode="signup"/>}/>
         <Route path="/login" element={<LoginPage mode="login"/>}/>   
-        <Route path="/test" element={<Test/>}></Route>
         <Route path="/" element={<Index/>}></Route>
         <Route path="/dashboard" element={<Dashboard transactions={transactions} holdings={holdings} prevMonthCategoryDistribution={prevMonthCategoryDistribution} monthBeforePrevCategoryDistribution={monthBeforePrevCategoryDistribution}/>} />
         <Route path="/transactions" element={<Transactions transactions={transactions}/>} />

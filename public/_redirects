@@ -1,0 +1,2 @@
+/*    /index.html   200
+# if user tries to reach dashboard directly like ..../dashboard, due to this file, index.html wll be served and then react-router will check the url /dashboard so redirected to dashboard. without this netlify might look for a physical file /dashboard and return 404 error.

@@ -1,7 +1,7 @@
 import Navbar from '../Components/Navbar';
 import ReactMarkdown from 'react-markdown';
 import {useState, useEffect} from 'react';
-import DashboardLogo from '../assets/dashboardLogo.svg';
+import DashboardLogo from '../assets/DashboardLogo.svg';
 import { getAiInsights } from '../api/aiInsights';
 import remarkGrm from 'remark-gfm';
 // import '../Dashboard.css';

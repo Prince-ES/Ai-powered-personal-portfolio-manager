@@ -7,7 +7,7 @@ import {Link} from 'react-router-dom'
 import {useState, useEffect} from 'react';
 import { priceChartData } from '../api/priceChartData';
 // import '../Dashboard.css';
-import DashboardLogo from '../assets/dashboardLogo.svg'
+import DashboardLogo from '../assets/DashboardLogo.svg'
 import RotateYourPhone from '../assets/rotateYourPhone.mp4'
 import { formatTransactionAmount } from '../Components/transAmtFormatting';
 
