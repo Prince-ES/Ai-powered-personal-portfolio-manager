@@ -16,7 +16,7 @@ const app = express();
 dotenv.config();
 
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: process.env.CLIENT_ORIGIN,
     credentials:true
 }));
 
@@ -24,13 +24,15 @@ app.use(express.json());
 
 app.use(cookieParser());
 
-mongoose.connect(process.env.mongoId)
+const PORT = process.env.PORT || 5000;
+
+mongoose.connect(process.env.mongoURI)
     .then(()=>{
         console.log('connected to DB');
     })
     .then(()=>{
-        app.listen(5000,()=>{
-            console.log('server running');
+        app.listen(PORT,'0.0.0.0',()=>{
+            console.log(`Server running on port ${PORT}`);
         })
     })
 
