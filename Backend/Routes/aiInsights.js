@@ -1,11 +1,11 @@
 import express from 'express';
-import  {authenticateToken } from '../middlewares/authMiddleware.js';
+// import  {authenticateToken } from '../middlewares/authMiddleware.js';
 import axios from 'axios';
 
 
 const router = express.Router();
 
-router.post('/getAiAnalysis', authenticateToken, async(req,res)=>{
+router.post('/getAiAnalysis', async(req,res)=>{
     try{
         // eslint-disable-next-line no-undef
         const aiApiKey = process.env.openRouterApiKey;
