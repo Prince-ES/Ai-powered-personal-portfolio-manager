@@ -41,11 +41,8 @@ router.post('/addTransaction', async(req,res)=>{
 router.get('/exampleTransactions', async(req,res)=>{
     try{
         const exampleTransactions = await transactionModel.find();
-        if(exampleTransactions){
-            res.status(200).json(exampleTransactions);
-        }else{
-            res.status(200).json({message:"No example trasactions"});
-        }
+
+        res.status(200).json(exampleTransactions);
         
     }catch(err){
         res.status(500).json({error:err.message});

@@ -6,6 +6,6 @@ export async function getHoldings(){
 }
 
 export async function getExampleHoldings(){
-    const response = await api.get('/exampleHoldings');
+    const response = await api.get('/holdings/exampleHoldings');
     return response;
 }

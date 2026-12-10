@@ -19,19 +19,15 @@ router.get('/',async (req,res)=>{
     }
 })
 
-router.get('/exampleHoldings', async (req,res)=>{
-    try{
+router.get('/exampleHoldings', async (req, res) => {
+    try {
         const exampleHoldings = await holdingsModel.find();
-        if(exampleHoldings){
-            const holdings = await holdingsModel.find();
-            res.status(200).json(holdings);
-        }else{
-            res.status(200).json({message: "no example holdings"});
-        }
-        
-    }catch(err){
-        res.status(500).json({error:err.message});
+
+        return res.status(200).json(exampleHoldings);
+
+    } catch (err) {
+        return res.status(500).json({ error: err.message });
     }
-})
+});
 
 export {router as holdingsRouter};
