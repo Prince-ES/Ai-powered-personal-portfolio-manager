@@ -70,8 +70,8 @@ function Portfolio({holdings}){
             <div className="max-sm:hidden content pt-4 pb-4 flex flex-col relative z-3 gap-8">
                 <div className="h-screen w-full flex flex-col items-center justify-center">
                     <div className="text-white p-8  flex flex-col items-center justify-center transform translate-y-[-13%] gap-16">
-                        <h1 className="gradientTitle text-8xl font-bold text-center">Investment Portfolio</h1>
-                        <h2 className="text-5xl font-bold text-center">Monitor your holdings, track performance, analyze allocation, and discover opportunities to strengthen your portfolio.</h2>
+                        <h1 className="gradientTitle text-8xl max-lg:text-7xl max-md:text-6xl max-sm:text-5xl font-bold text-center">Investment Portfolio</h1>
+                        <h2 className="text-5xl max-lg:text-4xl max-md:text-3xl max-sm:text-2xl font-bold text-center">Monitor your holdings, track performance, analyze allocation, and discover opportunities to strengthen your portfolio.</h2>
                     </div>
                 </div>
                 <div className={`pageTitle w-full text-3xl bg-black/35 border-y border-white py-4 px-8 text-white font-bold max-md:text-center ${holdings.length === 19 ? 'block': 'hidden' }`}>
